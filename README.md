@@ -1,6 +1,8 @@
 # FigMeridian by Fig Pro Audio
 
-Two synth layers, 260 factory presets and a step sequencer. Play in your DAW or open the standalone instrument.
+Two synth layers, 360 factory presets and a step sequencer. Play in your DAW or open the standalone instrument.
+
+Choose **BROWSE → HORIZON** to try 100 new sounds, split evenly between dark industrial and melodic presets. The original 260 programs keep their numbers in your DAW. Compare edits with A/B or undo up to 64 changes.
 
 [Download FigMeridian](https://github.com/figrec-png/FigMeridian-Releases/releases/latest) · [Hear the synth](https://figproaudio.com/figmeridian.html) · [Support](https://figproaudio.com/support.html)
 
